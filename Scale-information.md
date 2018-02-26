@@ -1,0 +1,3 @@
+Vendor ID: 0x0922
+Product ID: 0x8009
+
